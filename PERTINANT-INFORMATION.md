@@ -7,7 +7,6 @@ _______
 link| mechanism
 -|-                                     
 [model 1](https://www.sciencedirect.com/science/article/pii/S1877705812026100)|piston mechanism type 1
-
 [other different types](https://www.youtube.com/watch?v=pgtKwCLNf2Y)|wheels/dragging/piston
 
 ## Direct available solutions
