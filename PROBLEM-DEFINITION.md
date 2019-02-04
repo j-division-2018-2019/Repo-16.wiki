@@ -13,9 +13,9 @@
 > Anusha l (1023)
 
 # CLIENT
-> 
+> Mrs Madhu Asundi
 # user
->
+> 
 
 QUESTIONS SUCH AS|THIS QUESTION HELPS THE DESIGNER TO|answers
 -|-|-
@@ -61,6 +61,31 @@ STABILITY|1|1|1|***|1|4
 ADVANCED OPTIONS|1|0|0|0|*** |1
 
 # PROBLEM DEFINITION VERSION 1.1
+
+**Design a robot/machine which can transport/move across a rope with stability and can carry payload and also should be easy to handle and with advanced controlling options**
+
+## CONSTRAINTS
+> Minimum payload- 20-30 gms
+
+> price range- not more than 4000 rs
+
+# PROBLEM DEFINITION VERSION 1.2
+
+**Design a robot/machine which can transport/move across a rope with stability and can carry payload and also should be easy to handle and with advanced controlling options.Cost of the toy should not exceed  4000 rs and should carry a minimum payload of 20-30 grams.**
+
+## FUNCTIONS
+> device should stop at a particular distance.
+
+> device should sense obstacle.
+
+> device should transport goods without dropping them.
+
+> device should stop as an when applied break.
+
+# PROBLEM DEFINITION VERSION 1.3
+
+**Design a robot/machine which can transport/move across a rope with stability and can carry payload and also should be easy to handle and with advanced controlling options.Cost of the toy should not exceed  4000 rs and should carry a minimum payload of 20-30 grams, it must also perform functions such as sensing obstacle,travel distance controlling,safe goods transporting and controlled breaking system.**
+
 
 
 
