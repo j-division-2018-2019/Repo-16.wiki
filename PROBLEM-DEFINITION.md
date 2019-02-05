@@ -29,7 +29,7 @@ what functions and features except for the walking or rope do you expect|establi
 how do you want to control it||mobile or remote or just few buttons
 do you want more advanced options ||preferable such as controlling length and also obstacle sensing
 
-# BASIC RESEARCH AND CuSToMER INTERACTION
+# BASIC RESEARCH AND CUSTOMER INTERACTION
 SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 -|-|-
 1| As the device needs to move on rope ,stability plays an important factor|device must be stable enough
