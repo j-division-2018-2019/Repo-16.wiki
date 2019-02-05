@@ -24,12 +24,12 @@ what visualisation do you mean by rope walking?||machine that can grip with the 
 what type of payload do you what it to sustain?| |not heavy goods
 what is your price range?|constraints|3000-4000 Rs
 what should be the minimum payload it must carry| |20-30 grams
-whould you prefer wheels or piston based legs||which ever is easy for easy movement
+would you prefer wheels or piston based legs||which ever is easy for easy movement
 what functions and features except for the walking or rope do you expect|establish functions|transporting  goods and must be easy to handle
 how do you want to control it||mobile or remote or just few buttons
 do you want more advanced options ||preferable such as controlling length and also obstacle sensing
 
-# BASIC RESEARCH AND COSTUMER INTERACTION
+# BASIC RESEARCH AND CuSToMER INTERACTION
 SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 -|-|-
 1| As the device needs to move on rope ,stability plays an important factor|device must be stable enough
