@@ -42,7 +42,7 @@ SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 4.| controlling the machine plays an important role as movement of the device is a major factor|minimum 3 options for controlling to be given through user interface such as breaks,distance control etc
 5.|safety of the payload i.e no destruction should be done to the goods carrying|safety measures such as locking the goods is to implemented
 6.|weight should be less as the rope should hold it|weight of the device should be less than 2.5kg
-7.|minimum time for which it should work in one go should be efficient|minimum 3 hours active duration
+7.|device should be efficient enough|minimum 3 hours active duration
 
 
 
