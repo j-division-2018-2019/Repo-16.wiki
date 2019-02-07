@@ -5,14 +5,15 @@
 It is a type of robot which can move on a rope and can carry some load from a place to another.And can also be helpful for militant like transporting food,armor,medicine etc.It can also be used in factories.
 
 ## EXISTING SOLUTIONS:
+S.No.|Link| Brief explanation
+-|-|-
+1.| [Showing Various Mechanism For The Robot](https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=15s)| The video is showing that we make a robot using different of mechanism like piston mechanism,four bar mechanism etc.
+2.| [How to make rope walking robot](https://www.youtube.com/watch?v=kLzgBmsN5e8)| It is a vertical rope climbing robot,made by using two dc motors,a battery,a switch two leds.
+3.| [Its single motor robot which can climb up as well as can climb down.](https://www.youtube.com/watch?v=LDC5t2SaqJ8)|Step by step instructions are given on how to make it at home. Its single motor robot which can climb up as well as can climb down.
+4.| [Tight Rope Walking Robot-Using Wheel](https://www.youtube.com/watch?v=wFvImHTTpK4)| It is horizontal tight rope walking robot which travels a particular distance and automatically stops.
+5.| [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)| It the robot which is designed to climb on a slope in rugged terrain area.
 
-1. [Showing Various Mechanism For The Robot](https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=15s)
-2. [How to make rope walking robot](https://www.youtube.com/watch?v=kLzgBmsN5e8)
-3. [Its single motor robot which can climb up as well as can climb down.](https://www.youtube.com/watch?v=LDC5t2SaqJ8)
-4. [Tight Rope Walking Robot-Using Wheel](https://www.youtube.com/watch?v=wFvImHTTpK4)
-5. [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)
-
-## ARDUINO STARTER KIT
+## Component Used
 COMPONENT | IMAGE | FUNCTION | LINK
 -|-|-|-
 Arduino mega 2560|![ARDUINO](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg) | Arduino is an open source microcontroller which can be easily programmed, erased and reprogrammed at any instant of time. | [INTRODUCTION TO ARDUINO MEGA 2560](https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html)
