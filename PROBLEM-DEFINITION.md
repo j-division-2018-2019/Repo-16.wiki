@@ -32,10 +32,12 @@ do you want more advanced options ||preferable such as controlling length
 SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 -|-|-
 1| As the device needs to move on rope ,stability plays an important factor|device must be stable enough
-2| The device must carry payload with ease| minimum payload od 20-30 gms should be carried easily
+2| The device must carry payload without dropping | minimum payload od 20-30 gms should be carried easily
 3| cost of the device should be affordable enough|no more than 4000 Rs should be the price
-4| controlling the machine plays an important role|minimum 3 options for controlling to be given
-5| means of controlling|either mobile or remote control
+4| controlling the machine plays an important role as movement of the device is a major factor|minimum 3 options for controlling to be given through user interface such as breaks,distance control etc
+5|safety of the payload i.e no destruction should be done to the goods carrying|safety measures such as locking the goods is to implemented
+
+
 
 
 
@@ -48,34 +50,36 @@ a| easy to handle
 b|affordable cost price
 c|payload must be 20-30gms
 d|stability
-e|advanced options
+e|safety of the payload
 
 # PAIRWISE COMPARISON CHART
-GOALS|EASY TO HANDLE|AFFORDABLE COST PRICE|MINIMUM PAYLOAD|STABILITY|ADVANCED OPTIONS|TOTAL
+GOALS|EASY TO HANDLE|AFFORDABLE COST PRICE|MINIMUM PAYLOAD|STABILITY|SAFETY|TOTAL
 -|-|-|-|-|-|-
 EASY TO HANDLE|***|1|0|0|0|1
- AFFORDABLE COST PRICE|0|***|0|0|1|1
-MINIMUM PAYLOAD|1|1|***|0|1|3
+ AFFORDABLE COST PRICE|0|***|0|0|0|0
+MINIMUM PAYLOAD|1|1|***|0|0|2
 STABILITY|1|1|1|***|1|4
-ADVANCED OPTIONS|1|0|0|0|*** |1
+SAFETY|1|1|1|0|*** |3
 
 # PROBLEM DEFINITION VERSION 1.1
 
-**Design a robot/machine which can transport/move across a rope with stability and can carry payload and also should be easy to handle and with advanced controlling options**
+**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and easy to handle**
 
 ## CONSTRAINTS
-> Minimum payload- 20-30 gms
+> Minimum payload- 30 gms
 
 > price range- not more than 4000 rs
 
+> length-less than 40 cms
+
+
+
 # PROBLEM DEFINITION VERSION 1.2
 
-**Design a robot/machine which can transport/move across a rope with stability and can carry payload and also should be easy to handle and with advanced controlling options.Cost of the toy should not exceed  4000 rs and should carry a minimum payload of 20-30 grams.**
+**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and easy to handle.It should carry a minimum payload of 30 gms with price not exceeding 4000 Rs and also its size/length less than 40cms**
 
 ## FUNCTIONS
 > device should stop at a particular distance.
-
-> device should sense obstacle.
 
 > device should transport goods without dropping them.
 
@@ -83,7 +87,7 @@ ADVANCED OPTIONS|1|0|0|0|*** |1
 
 # PROBLEM DEFINITION VERSION 1.3
 
-**Design a robot/machine which can transport/move across a rope with stability and can carry payload and also should be easy to handle and with advanced controlling options.Cost of the toy should not exceed  4000 rs and should carry a minimum payload of 20-30 grams, it must also perform functions such as sensing obstacle,travel distance controlling,safe goods transporting and controlled breaking system.**
+**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and easy to handle.It should carry a minimum payload of 30 gms with price not exceeding 4000 Rs and also its size/length less than 40cms, it must also perform functions such as travel distance controlling,safe goods transporting and controlled breaking system.**
 
 
 
