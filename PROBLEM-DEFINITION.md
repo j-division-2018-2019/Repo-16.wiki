@@ -21,7 +21,7 @@ S.No.|QUESTIONS SUCH AS|ANSWERS|CATEGORY
 -|-|-|-
 1.|what is the main purpose of this robot?|for transporting goods|objective
 2.|what visualisation do you mean by rope walking?|machine that can grip with the rope while moving i.e stable|objective
-3.|what is your price range?|not more than 4000 Rs?|constraint
+3.|what is your price range?|not more than 4000 Rs|constraint
 4.|what should be the minimum payload it must carry?| 200 grams|constraint
 5.|would you prefer wheels or piston based legs?|which ever is for stable movement|objective
 6.|what other functions and features expect for the robot do you expect?|payload safety|objective
