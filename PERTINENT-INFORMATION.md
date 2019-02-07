@@ -8,14 +8,15 @@ It is a type of robot which can move on a rope and can carry some load from a pl
 S.No.|Link| Mechanism used
 -|-|-
 1.| [DIY PROJECT](https://www.youtube.com/watch?v=zgsUSRoe9qs) | Based on arm mechanism
-2.| [How to make rope walking robot](https://www.youtube.com/watch?v=kLzgBmsN5e8)| It is a vertical rope climbing robot,made by using two dc motors,a battery,a switch two leds.
+2.| [How to make rope walking robot](https://www.youtube.com/watch?v=bp0vouT0OOw)|Based on arm mechanism
 3.| [Its single motor robot which can climb up as well as can climb down.](https://www.youtube.com/watch?v=LDC5t2SaqJ8)|Step by step instructions are given on how to make it at home. Its single motor robot which can climb up as well as can climb down.
 4.| [Tightrope Walking Robot-Using Wheels](https://www.youtube.com/watch?v=wFvImHTTpK4)| It is a tight rope walking robot which has the skill of moving along a thin wire or rope using wheels. This wire moving robot can maintain its balance and  can travel for a given distance . And also automatically stops once it has reached its particular distance.
 5.| [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)| It the robot which is designed to climb on a slope in rugged terrain area.
 ## DIY Projects:
-![rope climbing robot](https://i.ytimg.com/vi/zgsUSRoe9qs/hqdefault.jpg)
+## 1.![rope climbing robot](https://i.ytimg.com/vi/zgsUSRoe9qs/hqdefault.jpg)
 for more information [click here...](https://www.youtube.com/watch?v=zgsUSRoe9qs)
-1. About Robot:
+ 
+About Robot:
 * Rope climbing robot. 
 * Made from dc motor and gear mechanism. 
 * works on simple 1.5 volt AA battery. 
@@ -31,20 +32,24 @@ The robot is based on gear mechanism.it a made up off a dc motor and it works on
 * Robot is not stable.
 * Can't carry any payload. 
 
-**2. Simple Cardboard rope walking robot**
 
-![screenshot_2019-02-07-23-37-18-668_com google android youtube](https://user-images.githubusercontent.com/47116151/52435449-e6fc4980-2b37-11e9-9619-37136fcb83e8.png)
+
+## 2.![screenshot_2019-02-07-23-37-18-668_com google android youtube](https://user-images.githubusercontent.com/47116151/52435449-e6fc4980-2b37-11e9-9619-37136fcb83e8.png)
+for more information [click here...](https://www.youtube.com/watch?v=bp0vouT0OOw)
+
+About Robot:
 
 It is a simple rope walking robot made using cardboard.It is controlled using stepper motor connected to remote through wired connection.
 It moves forward in a particular connection and moves backward on reversing the connection.
 
-[Video Link](https://www.youtube.com/watch?v=bp0vouT0OOw)
+### Drawbacks
 
-### Disadvantages
+* Has less stability as it's arm get off from the ropes.
+* Does not stops automatically.
 
-It does not has much stability and and it's arm get off from the ropes.
-
-
+### Advantages:
+* Less time consuming.
+* Cheap.
 
 # Motor based robot
 
