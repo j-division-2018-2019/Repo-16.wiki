@@ -17,16 +17,19 @@
 # user
 > depends on the requirement
 
-QUESTIONS SUCH AS|THIS QUESTION HELPS THE DESIGNER TO|answers
--|-|-
-what is the main purpose of this robot?|identify clients objective|for transporting goods 
-what visualisation do you mean by rope walking?||machine that can grip with the rope while moving i.e stable
-what is your price range?|constraints|not more than 4000 Rs
-what should be the minimum payload it must carry| |20-30 grams
-would you prefer wheels or piston based legs||which ever is easy for easy movement
-what functions and features except for the walking or rope do you expect|establish functions|transporting  goods without dropping them
-how do you want to control it||through any user interface
-do you want more advanced options ||preferable such as controlling length
+sl|noQUESTIONS SUCH AS|ANSWERS|CATEGORY
+-|-|-|-
+1.|what is the main purpose of this robot?|for transporting goods|objective
+2.|what visualisation do you mean by rope walking?|machine that can grip with the rope while moving i.e stable|objective
+3.|what is your price range?|not more than 4000 Rs?|constraint
+4.|what should be the minimum payload it must carry?| 200 grams|constraint
+5.|would you prefer wheels or piston based legs?|which ever is for stable movement|objective
+6.|what other functions and features expect for the robot do you expect?|payload safety|objective
+7.|how do you want to control it?|through any user interface|function
+8.|do you want more advanced options ?|preferable such as controlling length|function
+9.|what is the minimum time the device must be able to work once started?|3 hours|constraint
+10.|what is the minimum distance it should cover?|5 meters|constraint
+11.|what speed is preferable for the transport of goods?|whichever is safe for the payload|constraint
 
 # BASIC RESEARCH AND CUSTOMER INTERACTION
 SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
