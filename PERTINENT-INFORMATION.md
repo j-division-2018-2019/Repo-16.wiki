@@ -110,5 +110,10 @@ Gears|![gears](https://5.imimg.com/data5/QQ/CU/MY-24584/automobile-gears-500x500
 # COST
 The device can cost somewhere less than 4000 Rs according to data as per now
 
+# REFRENCES
+[1]MechSE at Illinois.(4th May 2017).Youtube.Retrived from https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=19s 
 
+[2]Christopher Wambach.(31st January 2019).Youtube.Retrived from https://www.youtube.com/watch?v=wFvImHTTpK4
+
+[4]Chandan Ganotra.(9th August 2016).Youtube.Retrived from https://www.youtube.com/watch?v=bp0vouT0OOw
  
