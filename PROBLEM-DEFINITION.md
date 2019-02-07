@@ -49,11 +49,11 @@ SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 ## Design objectives
 S.No.|objectives
 -|-
-a|Easy to handle
-b|Affordable cost price
-c|Payload must be 20-30gms
-d|Stability
-e|Safety of the payload
+a.|Easy to handle
+b.|Affordable cost price
+c.|Payload must be 20-30gms
+d.|Stability
+e.|Safety of the payload
 
 # PAIRWISE COMPARISON CHART
 GOALS|EASY TO HANDLE|AFFORDABLE COST PRICE|MINIMUM PAYLOAD|STABILITY|SAFETY|TOTAL
