@@ -10,7 +10,7 @@ It is a type of robot which can move on a rope and can carry some load from a pl
 2. [How to make rope walking robot](https://www.youtube.com/watch?v=kLzgBmsN5e8)
 3. [Its single motor robot which can climb up as well as can climb down.](https://www.youtube.com/watch?v=LDC5t2SaqJ8)
 4. [Tight Rope Walking Robot-Using Wheel](https://www.youtube.com/watch?v=wFvImHTTpK4)
-5. [designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)
+5. [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)
 
 ## ARDUINO STARTER KIT
 COMPONENT | IMAGE | FUNCTION | LINK
