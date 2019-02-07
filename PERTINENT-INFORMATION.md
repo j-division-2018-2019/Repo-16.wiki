@@ -31,6 +31,20 @@ The robot is based on gear mechanism.it a made up off a dc motor and it works on
 * Robot is not stable.
 * Can't carry any payload. 
 
+**2. Simple Cardboard rope walking robot**
+
+![screenshot_2019-02-07-23-37-18-668_com google android youtube](https://user-images.githubusercontent.com/47116151/52435449-e6fc4980-2b37-11e9-9619-37136fcb83e8.png)
+
+It is a simple rope walking robot made using cardboard.It is controlled using stepper motor connected to remote through wired connection.
+It moves forward in a particular connection and moves backward on reversing the connection.
+
+[Video Link](https://www.youtube.com/watch?v=bp0vouT0OOw)
+
+### Disadvantages
+
+It does not has much stability and and it's arm get off from the ropes.
+
+
 
 # Motor based robot
 
