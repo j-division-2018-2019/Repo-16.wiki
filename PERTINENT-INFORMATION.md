@@ -5,16 +5,34 @@
 It is a type of robot which can move on a rope and can carry some load from a place to another.And can also be helpful for militant like transporting food,armor,medicine etc.It can also be used in factories.
 
 ## EXISTING SOLUTIONS:
-S.No.|Link| Brief explanation
+S.No.|Link| Mechanism used
 -|-|-
-1.| [Showing Various Mechanism For The Robot](https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=15s)| The video is showing that we make a robot using different of mechanism like piston mechanism,four bar mechanism etc.
+1.| [DIY PROJECT](https://www.youtube.com/watch?v=zgsUSRoe9qs) | Based on arm mechanism
 2.| [How to make rope walking robot](https://www.youtube.com/watch?v=kLzgBmsN5e8)| It is a vertical rope climbing robot,made by using two dc motors,a battery,a switch two leds.
 3.| [Its single motor robot which can climb up as well as can climb down.](https://www.youtube.com/watch?v=LDC5t2SaqJ8)|Step by step instructions are given on how to make it at home. Its single motor robot which can climb up as well as can climb down.
 4.| [Tightrope Walking Robot-Using Wheels](https://www.youtube.com/watch?v=wFvImHTTpK4)| It is a tight rope walking robot which has the skill of moving along a thin wire or rope using wheels. This wire moving robot can maintain its balance and  can travel for a given distance . And also automatically stops once it has reached its particular distance.
 5.| [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)| It the robot which is designed to climb on a slope in rugged terrain area.
+## DIY Projects:
+![rope climbing robot](https://i.ytimg.com/vi/zgsUSRoe9qs/hqdefault.jpg)
+for more information [click here...](https://www.youtube.com/watch?v=zgsUSRoe9qs)
+1. About Robot:
+* Rope climbing robot. 
+* Made from dc motor and gear mechanism. 
+* works on simple 1.5 volt AA battery. 
+* Gear mechanism from old dvd player.
+
+The robot is based on gear mechanism.it a made up off a dc motor and it works on simple 1.5 v battery and a gear.All the components are connected on a single plate and two pins which are band at 90 degree in opposite direction so that it can be hooked on the rope.On switching on the connection it starts moving.
+### Advantages
+* Less time consuming in making of robot.
+* Cheap.
+
+### Drawback
+* It can't stops automatically after completing a particular distance.
+* Robot is not stable.
+* Can't carry any payload. 
 
 
-# 3. Motor based robot
+# Motor based robot
 
 This is a really simple machine which can perform the function of climbing front and back the rope, the speciality of this bot it it works totally on a single motor
 
