@@ -10,7 +10,7 @@ S.No.|Link| Brief explanation
 1.| [Showing Various Mechanism For The Robot](https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=15s)| The video is showing that we make a robot using different of mechanism like piston mechanism,four bar mechanism etc.
 2.| [How to make rope walking robot](https://www.youtube.com/watch?v=kLzgBmsN5e8)| It is a vertical rope climbing robot,made by using two dc motors,a battery,a switch two leds.
 3.| [Its single motor robot which can climb up as well as can climb down.](https://www.youtube.com/watch?v=LDC5t2SaqJ8)|Step by step instructions are given on how to make it at home. Its single motor robot which can climb up as well as can climb down.
-4.| [Tightrope Walking Robot-Using Wheels](https://www.youtube.com/watch?v=wFvImHTTpK4)| It is a tight rope walking robot which has the skill of moving along a thin wire or rope using wheels. This wire moving robot can maintain their balance and  can travel for a given distance . And also automatically stops once it has reached its particular distance.
+4.| [Tightrope Walking Robot-Using Wheels](https://www.youtube.com/watch?v=wFvImHTTpK4)| It is a tight rope walking robot which has the skill of moving along a thin wire or rope using wheels. This wire moving robot can maintain its balance and  can travel for a given distance . And also automatically stops once it has reached its particular distance.
 5.| [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)| It the robot which is designed to climb on a slope in rugged terrain area.
 
 ## Component Used
