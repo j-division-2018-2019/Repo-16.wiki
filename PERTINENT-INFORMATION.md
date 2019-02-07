@@ -12,6 +12,16 @@ S.No.|Link| Mechanism used
 3.| [Its single motor robot which can climb up as well as can climb down.](https://www.youtube.com/watch?v=LDC5t2SaqJ8)|Step by step instructions are given on how to make it at home. Its single motor robot which can climb up as well as can climb down.
 4.| [Tightrope Walking Robot-Using Wheels](https://www.youtube.com/watch?v=wFvImHTTpK4)| It is a tight rope walking robot which has the skill of moving along a thin wire or rope using wheels. This wire moving robot can maintain its balance and  can travel for a given distance . And also automatically stops once it has reached its particular distance.
 5.| [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)| It the robot which is designed to climb on a slope in rugged terrain area.
+
+**4. Wheel Mechanism Rope Walking Robot**
+
+![wheel](https://user-images.githubusercontent.com/47116151/52438655-cf28c380-2b3f-11e9-8ffb-8823ad626ed6.jpg)
+
+Wheels are used to make the robot move on the rope. A motor is used to rotate the wheels and the robot moves on the rope.
+
+[Video Link](https://www.youtube.com/watch?v=wFvImHTTpK4) 
+
+
 ## DIY Projects:
 ## 1.![rope climbing robot](https://i.ytimg.com/vi/zgsUSRoe9qs/hqdefault.jpg)
 for more information [click here...](https://www.youtube.com/watch?v=zgsUSRoe9qs)
