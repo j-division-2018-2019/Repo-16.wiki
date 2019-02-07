@@ -40,5 +40,8 @@ Jumper Wire|![Jumper Wire](https://www.kitronik.co.uk/media/catalog/product/cach
 Resistor Box |![Resistor Box](https://potentiallabs.com/cart/image/cache/catalog/Oct-2018%20components/updated/Resistor_Box-800x800.JPG)|It contains various types of resistor and of different values | --
 LEDs |![LEDs](https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg)|A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.|[Abut LEDs](https://www.toppr.com/bytes/principles-of-led/)
 
+# COST
+The device can cost somewhere less than 4000 Rs according to data as per now
+
 
  
