@@ -17,7 +17,7 @@
 # user
 > depends on the requirement
 
-sl|noQUESTIONS SUCH AS|ANSWERS|CATEGORY
+S.No.|QUESTIONS SUCH AS|ANSWERS|CATEGORY
 -|-|-|-
 1.|what is the main purpose of this robot?|for transporting goods|objective
 2.|what visualisation do you mean by rope walking?|machine that can grip with the rope while moving i.e stable|objective
