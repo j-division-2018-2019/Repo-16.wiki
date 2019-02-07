@@ -13,6 +13,16 @@ S.No.|Link| Brief explanation
 4.| [Tightrope Walking Robot-Using Wheels](https://www.youtube.com/watch?v=wFvImHTTpK4)| It is a tight rope walking robot which has the skill of moving along a thin wire or rope using wheels. This wire moving robot can maintain its balance and  can travel for a given distance . And also automatically stops once it has reached its particular distance.
 5.| [Designed for climbing on slope](https://www.youtube.com/watch?v=fAxrd_IivlI)| It the robot which is designed to climb on a slope in rugged terrain area.
 
+
+# 3. Motor based robot
+
+This is a really simple machine which can perform the function of climbing front and back the rope, the speciality of this bot it it works totally on a single motor
+
+![SINGLE MOTOR ROPE WALKING MACHINE](https://i.ytimg.com/vi/LDC5t2SaqJ8/maxresdefault.jpg)
+
+## Mechanism of working
+the mechanism used here is a modification of servo motor.removing the motor and the three wires from the circuit are taken out.on the top soft knot there is a gear cut it out,assemble all the parts of the motor and in the exactly opposite side of the motor make a hole,take a iron wire and bend it 90 degree and bend it again.pass it through the opposite side hole which we made before,glue it properly on both the sides and to make it exactly look like a bycycle pedal usong this mechanism the rest of the model is constructed. 
+
 ## Component Used
 COMPONENT | IMAGE | FUNCTION | LINK
 -|-|-|-
