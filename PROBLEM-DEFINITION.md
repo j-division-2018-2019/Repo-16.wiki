@@ -8,7 +8,7 @@
 
 > Himanshu Mishra(1001)
 
-> Manish Singh Kushwa(1055)
+> Manish Singh Kuswaha(1055)
 
 > Anusha l (1023)
 
@@ -47,19 +47,19 @@ SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 
 
 ## Design objectives
-slno|obectives
+S.No.|objectives
 -|-
-a| easy to handle
-b|affordable cost price
-c|payload must be 20-30gms
-d|stability
-e|safety of the payload
+a|Easy to handle
+b|Affordable cost price
+c|Payload must be 20-30gms
+d|Stability
+e|Safety of the payload
 
 # PAIRWISE COMPARISON CHART
 GOALS|EASY TO HANDLE|AFFORDABLE COST PRICE|MINIMUM PAYLOAD|STABILITY|SAFETY|TOTAL
 -|-|-|-|-|-|-
 EASY TO HANDLE|***|1|0|0|0|1
- AFFORDABLE COST PRICE|0|***|0|0|0|0
+AFFORDABLE COST PRICE|0|***|0|0|0|0
 MINIMUM PAYLOAD|1|1|***|0|0|2
 STABILITY|1|1|1|***|1|4
 SAFETY|1|1|1|0|*** |3
@@ -71,9 +71,9 @@ SAFETY|1|1|1|0|*** |3
 ## CONSTRAINTS
 > Minimum payload- 30 gms
 
-> price range- not more than 4000 rs
+> Price range- not more than 4000 rs
 
-> length-less than 40 cms
+> Length-less than 40 cms
 
 
 
@@ -82,11 +82,11 @@ SAFETY|1|1|1|0|*** |3
 **Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and easy to handle.It should carry a minimum payload of 30 gms with price not exceeding 4000 Rs and also its size/length less than 40cms**
 
 ## FUNCTIONS
-> device should stop at a particular distance.
+> Device should stop at a particular distance.
 
-> device should transport goods without dropping them.
+> Device should transport goods without dropping them.
 
-> device should stop as an when applied break.
+> Device should stop as an when applied break.
 
 # PROBLEM DEFINITION VERSION 1.3
 
