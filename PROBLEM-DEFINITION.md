@@ -38,7 +38,7 @@ SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 2.| The device must carry payload without dropping | minimum payload od 20-30 gms should be carried easily
 3.| cost of the device should be affordable enough|no more than 4000 Rs should be the price
 4.| controlling the machine plays an important role as movement of the device is a major factor|minimum 3 options for controlling to be given through user interface such as breaks,distance control etc
-5|safety of the payload i.e no destruction should be done to the goods carrying|safety measures such as locking the goods is to implemented
+5.|safety of the payload i.e no destruction should be done to the goods carrying|safety measures such as locking the goods is to implemented
 
 
 
