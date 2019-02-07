@@ -23,10 +23,10 @@ S.No.|QUESTIONS SUCH AS|ANSWERS|CATEGORY
 2.|what visualisation do you mean by rope walking?|machine that can grip with the rope while moving i.e stable|objective
 3.|what is your price range?|not more than 4000 Rs|constraint
 4.|what should be the minimum payload it must carry?| 200 grams|constraint
-5.|would you prefer wheels or piston based legs?|which ever is for stable movement|objective
+5.|would you prefer wheels or piston based legs?|which ever is better for stable movement|objective
 6.|what other functions and features expect for the robot do you expect?|payload safety|objective
 7.|how do you want to control it?|through any user interface|function
-8.|do you want more advanced options ?|preferable such as controlling length|function
+8.|do you want more advanced options ?|preferable such as controlling distance travelled|function
 9.|what is the minimum time the device must be able to work once started?|3 hours|constraint
 10.|what is the minimum distance it should cover?|5 meters|constraint
 11.|what speed is preferable for the transport of goods?|whichever is safe for the payload|constraint
@@ -37,10 +37,10 @@ S.No.|QUESTIONS SUCH AS|ANSWERS|CATEGORY
 SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 -|-|-
 1.| As the device needs to move on rope ,stability plays an important factor|device must be stable enough
-2.| The device must carry payload without dropping | minimum payload od 200 gms should be carried easily
+2.| The device must carry payload without dropping | minimum payload of 200 gms should be carried easily
 3.| cost of the device should be affordable enough|no more than 4000 Rs should be the price
-4.| controlling the machine plays an important role as movement of the device is a major factor|minimum 3 options for controlling to be given through user interface such as breaks,distance control etc
-5.|safety of the payload i.e no destruction should be done to the goods carrying|safety measures such as locking the goods is to implemented
+4.| controlling the movement of machine plays an important role being the main function|minimum 3 options for controlling to be given through user interface such as breaks,distance control etc
+5.|safety of the payload i.e no destruction should be done to the goods carrying|safety measures such as locking the goods is to be implemented
 6.|weight should be less as the rope should hold it|weight of the device should be less than 2.5kg
 7.|device should be efficient enough|minimum 3 hours active duration
 
