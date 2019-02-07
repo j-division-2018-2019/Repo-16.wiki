@@ -30,8 +30,8 @@ S.No.|QUESTIONS SUCH AS|ANSWERS|CATEGORY
 9.|what is the minimum time the device must be able to work once started?|3 hours|constraint
 10.|what is the minimum distance it should cover?|5 meters|constraint
 11.|what speed is preferable for the transport of goods?|whichever is safe for the payload|constraint
-12.|what kind of rope would you prefer for the transporting|a thick one for the safety
-13.|what should be the weight of the machine|less than 2.5 kg
+12.|what kind of rope would you prefer for the transporting|a thick one for the safety|objective
+13.|what should be the weight of the machine|less than 2.5 kg|constraint
 
 # BASIC RESEARCH AND CUSTOMER INTERACTION
 SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
