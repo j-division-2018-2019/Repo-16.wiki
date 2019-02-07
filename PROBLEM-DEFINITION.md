@@ -90,7 +90,7 @@ SAFETY|1|1|1|0|*** |3
 
 # PROBLEM DEFINITION VERSION 1.3
 
-**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and easy to handle.It should carry a minimum payload of 30 gms with price not exceeding 4000 Rs and also its size/length less than 40cms, it must also perform functions such as travel distance controlling,safe goods transporting and controlled breaking system.**
+**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and easy to handle.It should carry a minimum payload of 30 gms with price not exceeding 4000 Rs and also its size/length less than 40 cms, it must also perform functions such as travel distance controlling,safe goods transporting and controlled breaking system.**
 
 
 
