@@ -21,7 +21,7 @@ This is a really simple machine which can perform the function of climbing front
 ![SINGLE MOTOR ROPE WALKING MACHINE](https://i.ytimg.com/vi/LDC5t2SaqJ8/maxresdefault.jpg)
 
 ## Mechanism of working
-the mechanism used here is a modification of servo motor.removing the motor and the three wires from the circuit are taken out.on the top soft knot there is a gear cut it out,assemble all the parts of the motor and in the exactly opposite side of the motor make a hole,take a iron wire and bend it 90 degree and bend it again.pass it through the opposite side hole which we made before,glue it properly on both the sides and to make it exactly look like a bycycle pedal usong this mechanism the rest of the model is constructed. 
+the mechanism used here is a modification of servo motor,removing the motor and the three wires from the circuit are taken out,on the top soft knot there is a gear cut it out,assemble all the parts of the motor and in the exactly opposite side of the motor make a hole,take a iron wire and bend it 90 degree and bend it again.pass it through the opposite side hole which we made before,glue it properly on both the sides and to make it exactly look like a bycycle pedal using this mechanism the rest of the model is constructed. 
 
 ## Component Used
 COMPONENT | IMAGE | FUNCTION | LINK
