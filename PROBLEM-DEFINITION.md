@@ -21,13 +21,12 @@ QUESTIONS SUCH AS|THIS QUESTION HELPS THE DESIGNER TO|answers
 -|-|-
 what is the main purpose of this robot?|identify clients objective|for transporting goods 
 what visualisation do you mean by rope walking?||machine that can grip with the rope while moving i.e stable
-what type of payload do you what it to sustain?| |not heavy goods
-what is your price range?|constraints|3000-4000 Rs
+what is your price range?|constraints|not more than 4000 Rs
 what should be the minimum payload it must carry| |20-30 grams
 would you prefer wheels or piston based legs||which ever is easy for easy movement
-what functions and features except for the walking or rope do you expect|establish functions|transporting  goods and must be easy to handle
-how do you want to control it||mobile or remote or just few buttons
-do you want more advanced options ||preferable such as controlling length and also obstacle sensing
+what functions and features except for the walking or rope do you expect|establish functions|transporting  goods without dropping them
+how do you want to control it||through any user interface
+do you want more advanced options ||preferable such as controlling length
 
 # BASIC RESEARCH AND CUSTOMER INTERACTION
 SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
