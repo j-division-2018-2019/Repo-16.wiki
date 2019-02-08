@@ -67,8 +67,8 @@ It moves forward in a particular connection and moves backward on reversing the 
 
 ### Drawbacks
 
-* Has less stability as it's arm get off from the ropes.
-* Does not stops automatically.
+* Has less stability as it's arm gets off from the ropes.
+* Does not stop automatically.
 
 ### Advantages:
 * Less time consuming.
