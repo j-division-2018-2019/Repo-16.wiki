@@ -41,7 +41,7 @@ SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 3.| cost of the device should be affordable enough|no more than 4000 Rs should be the price
 4.| controlling the movement of machine plays an important role being the main function|minimum 3 options for controlling to be given through user interface such as breaks,distance control etc
 5.|safety of the payload i.e no destruction should be done to the goods carrying|safety measures such as locking the goods is to be implemented
-6.|weight should be less as the rope should hold it|weight of the device should be less than 2.5kg
+6.|weight should be less as the rope should hold it|weight of the device should be less than 1.5kg
 7.|device should be efficient enough|minimum 3 hours active duration
 
 
@@ -78,7 +78,7 @@ PORTABILITY|0|0|0|0|***|0
 
 > Price range- not more than Rs.4000
 
-> dimensions (40x20x20)cm^3
+> dimensions 40 cm x 20 cm x 20 cm
 
 > weight-less than 1.5 kg
 
