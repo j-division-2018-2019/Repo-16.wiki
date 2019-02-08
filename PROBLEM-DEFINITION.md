@@ -54,10 +54,9 @@ SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 S.No.|objectives
 -|-
 a.|Easy to handle
-b.|Efficient
-c.|Stability
-d.|Safety of the payload
-e.|portability
+b.|Stability
+c.|Safety of the payload
+d.|portability
 
 
 # PAIRWISE COMPARISON CHART
