@@ -100,7 +100,6 @@ PORTABILITY|0|0|0|0|***|0
 
 > Device should have safety notifications
 
-> bluetooth controlling 
 
 # PROBLEM DEFINITION VERSION 1.3
 
