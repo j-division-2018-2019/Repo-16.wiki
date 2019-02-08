@@ -107,6 +107,7 @@ Resistor Box |![Resistor Box](https://potentiallabs.com/cart/image/cache/catalog
 LEDs |![LEDs](https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg)|A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.|[Abut LEDs](https://www.toppr.com/bytes/principles-of-led/)
 Acrylic Sheet|![acrylic sheet](https://supplier.lv/media/menu/additional/big_2.jpg.1140x500_q85_crop-smart.jpg)|One of the greatest advantages of using acrylic plastic in place of glass is that while it's more durable, it also weighs 50% less than glass. ... Due to its incredible durability, acrylic can be used over a broad temperature range and has superior weather resistance compared to glass and other forms of plastic.|[Advantages Of acrylic sheet ](https://www.acmeplastics.com/content/advantages-acrylic/)
 Gears|![gears](https://5.imimg.com/data5/QQ/CU/MY-24584/automobile-gears-500x500.jpg)|a toothed wheel that works with others to alter the relation between the speed of a driving mechanism (such as the engine of a vehicle) and the speed of the driven parts (the wheels)."a racing bike with ten-speed gears|[gears wikipedia](https://en.wikipedia.org/wiki/Gear)
+Bluetooth Module HC-05|![](https://wiki.eprolabs.com/images/3/38/HC-05.jpg) |HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup.The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication.This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip Rluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). | [Bluetooth Module HC-05](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05)
 
 # COST
 The device can cost somewhere less than 4000 Rs according to data as per now
@@ -120,5 +121,6 @@ The device can cost somewhere less than 4000 Rs according to data as per now
 
 [4]Chandan Ganotra. (9th August 2016). Youtube. Retrieved from https://www.youtube.com/watch?v=bp0vouT0OOw
 
+[5]Brainergiser. (26th January 2015). Youtube. Retrieved from https://www.youtube.com/watch?v=LDC5t2SaqJ8
 
  
