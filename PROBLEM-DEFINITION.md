@@ -53,32 +53,32 @@ SL NO | OBSERVATION FROM LIT. SURVEY| REQUIREMENTS
 ## Design objectives
 S.No.|objectives
 -|-
-a.|weight
-b.|Affordable cost price
-c.|Payload must be 200gms
-d.|Stability
-e.|Safety of the payload
+a.|Easy to handle
+b.|Efficient
+c.|Stability
+d.|Safety of the payload
+e.|portability
 
 
 # PAIRWISE COMPARISON CHART
-GOALS|WEIGHT|AFFORDABLE COST PRICE|MINIMUM PAYLOAD|STABILITY|SAFETY|TOTAL
+GOALS|EASY TO HANDLE|EFFICIENT|STABILITY|SAFETY|PORTABILITY|TOTAL
 -|-|-|-|-|-|-
-WEIGHT|***|1|0|0|0|1
-AFFORDABLE COST PRICE|0|***|0|0|0|0
-MINIMUM PAYLOAD|1|1|***|0|0|2
-STABILITY|1|1|1|***|1|4
-SAFETY|1|1|1|0|*** |3
+EASY TO HANDLE|***|0|0|0|0|1|1
+EFFICIENT|1|***|0|0|1|1|2
+STABILITY|1|1|***|1|1|4
+SAFETY|1|1|0|*** |1|3
+PORTABILITY|0|0|0|0|***|0
 
 # PROBLEM DEFINITION VERSION 1.1
 
-**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and should be light enough**
+**Design a robot/machine which can transport/move across a rope with stability assuring safety of goods and also be easy to handle and efficient and portable**
 
 ## CONSTRAINTS
 > Minimum payload- 20 gms
 
-> Price range- not more than 4000 rs
+> Price range- not more than Rs.4000
 
-> dimensions 40*20*20
+> dimensions (40x20x20)cm^3
 
 > weight-less than 1.5 kg
 
@@ -86,22 +86,26 @@ SAFETY|1|1|1|0|*** |3
 
 
 
+
+
 # PROBLEM DEFINITION VERSION 1.2
 
-**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and should be light enough.It should carry a minimum payload of 20 gms with price not exceeding 4000 Rs and also its size/length less than 40 cms.The weight of the device should not exceed 1.5 kg.The minimum duration for which the device must be active to carry the load is 3 hours**
+**Design a robot/machine which can transport/move across a rope with stability assuring safety of goods and also be easy to handle and efficient and portable.It should carry a minimum payload of 20 gms with price not exceeding 4000 Rs and also its size/length less than 40 cms.The weight of the device should not exceed 1.5 kg.The minimum duration for which the device must be active to carry the load is 3 hours**
 
 ## FUNCTIONS
-> Device should stop at a particular distance.
+> Device should have distance controlling option.
 
 > Device should transport goods without dropping them.
 
-> Device should stop as an when applied break.
+> Device should stop as and  when applied break.
 
-> device should have safe packing of goods
+> Device should have safety notifications
+
+> bluetooth controlling 
 
 # PROBLEM DEFINITION VERSION 1.3
 
-**Design a robot/machine which can transport/move across a rope with stability and must also carry the payload with safety and should be light enough.It should carry a minimum payload of 20 gms with price not exceeding 4000 Rs and also its size/length less than 40 cms.The weight of the device should not exceed 1.5 kg.The minimum duration for which the device must be active to carry the load is 3 hours.It must also perform functions such as travel distance controlling,safe goods transporting and controlled breaking system,also it must have safe packing of goods**
+**Design a robot/machine which can transport/move across a rope with stability assuring safety of goods and also be easy to handle and efficient and portable.It should carry a minimum payload of 20 gms with price not exceeding 4000 Rs and also its size/length less than 40 cms.The weight of the device should not exceed 1.5 kg.The minimum duration for which the device must be active to carry the load is 3 hours.It must also perform functions such as travel distance controlling,and goods transporting ,controlled breaking and should also have safety notifications with also bluetooth controlling**
 
 
 
