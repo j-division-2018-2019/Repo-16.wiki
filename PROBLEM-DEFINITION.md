@@ -24,7 +24,7 @@ S.No.|QUESTIONS SUCH AS|ANSWERS|CATEGORY
 3.|what is your price range?|not more than 4000 Rs|constraint
 4.|what should be the minimum payload it must carry?| 200 grams|constraint
 5.|would you prefer wheels or piston based legs?|which ever is better for stable movement|objective
-6.|what other functions and features expect for the robot do you expect?|payload safety|objective
+6.|what other functions and features do you expect for the robot ?|payload safety|objective
 7.|how do you want to control it?|through any user interface|function
 8.|do you want more advanced options ?|preferable such as controlling distance travelled|function
 9.|what is the minimum time the device must be able to work once started?|3 hours|constraint
