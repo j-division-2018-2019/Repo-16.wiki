@@ -35,7 +35,8 @@ For more information [click here](https://www.youtube.com/watch?v=wFvImHTTpK4)
 
 
 ## DIY Projects:
-## 3.![rope climbing robot](https://i.ytimg.com/vi/zgsUSRoe9qs/hqdefault.jpg)
+## 3.
+![rope climbing robot](https://i.ytimg.com/vi/zgsUSRoe9qs/hqdefault.jpg)
  
 About Robot:
 * Rope climbing robot. 
@@ -111,9 +112,13 @@ Gears|![gears](https://5.imimg.com/data5/QQ/CU/MY-24584/automobile-gears-500x500
 The device can cost somewhere less than 4000 Rs according to data as per now
 
 # REFRENCES
-[1]MechSE at Illinois.(4th May 2017).Youtube.Retrived from https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=19s 
+[1]MechSE at Illinois. (4th May 2017). Youtube. Retrieved from https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=19s 
 
-[2]Christopher Wambach.(31st January 2019).Youtube.Retrived from https://www.youtube.com/watch?v=wFvImHTTpK4
+[2]Christopher Wambach. (31st January 2019). Youtube. Retrieved from https://www.youtube.com/watch?v=wFvImHTTpK4
 
-[4]Chandan Ganotra.(9th August 2016).Youtube.Retrived from https://www.youtube.com/watch?v=bp0vouT0OOw
+[3]Craftbunch. (20th January 2017). Youtube. Retrieved from https://www.youtube.com/watch?v=zgsUSRoe9qs
+
+[4]Chandan Ganotra. (9th August 2016). Youtube. Retrieved from https://www.youtube.com/watch?v=bp0vouT0OOw
+
+
  
