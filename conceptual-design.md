@@ -1,4 +1,4 @@
-# black box 
+# Black box 
 ![black box](https://user-images.githubusercontent.com/47072071/52909316-bb522f80-32ac-11e9-9876-017792b539af.png)
 
 # List of main functions 
@@ -25,6 +25,6 @@ send starting signal|accept the signal
  deactivate the system|
  pick the payload|
 
-# function tree
+# Function tree
 
 
