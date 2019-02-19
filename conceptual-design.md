@@ -26,6 +26,9 @@ send starting signal|accept the signal
  pick the payload|
 
 # Function tree
+# Glass Box
+![glass_box_2](https://user-images.githubusercontent.com/47116151/52986410-87e2e280-341d-11e9-98a7-26c1278e13fd.jpg)
+
 # MORPHOLOGICAL CHART
 FUNCTION | MEANS OF ACHIEVING 1| 2| 3 | 4
 -|-|-|-|-
