@@ -8,6 +8,8 @@
 4. safety notifications
 
 # User interface
+## load sensing
+
 user|machine
 -|-
 switch on|system activation
@@ -16,7 +18,15 @@ switch on|system activation
 insert load|sense the load
 -|store the load
  -|notification
+## distance control
+user|machine
+-|-
 input distance|accept and verify the distance
+
+
+## movement towards load
+user|machine
+-|-
 send starting signal|accept the signal
  -|movement towards the destination/end point
  -|reach end point
