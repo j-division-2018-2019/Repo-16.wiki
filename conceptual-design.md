@@ -53,6 +53,10 @@ SIGNAL ACCEPTING|BLUETOOTH|WIFI MODULE|
 
 ## DESIGNS
 
+### DESIGN 1
+![best 3](https://user-images.githubusercontent.com/47072071/53195572-edacb580-363b-11e9-82af-059a7d873f45.jpeg)
+
+
 ### DESIGN 2
 ![best](https://user-images.githubusercontent.com/47072071/53195305-63645180-363b-11e9-85b1-53ebbf89afa0.jpeg)
 
