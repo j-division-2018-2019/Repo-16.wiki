@@ -63,6 +63,9 @@ SIGNAL ACCEPTING|BLUETOOTH|WIFI MODULE|
 ### DESIGN 3
 ![best 2](https://user-images.githubusercontent.com/47072071/53195682-2d739d00-363c-11e9-8a68-2a60614ab8b4.jpeg)
 
+### DESIGN 4
+![best 5](https://user-images.githubusercontent.com/47072071/53195866-a2df6d80-363c-11e9-9a39-5a909e6813e5.jpeg)
+
 
 
 
