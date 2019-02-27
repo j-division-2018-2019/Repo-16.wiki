@@ -62,6 +62,8 @@ DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 # Selected design- DESIGN 2- 2 ARMED 
 # GLASS BOX CLUSTERING
+![glass_box_2 2](https://user-images.githubusercontent.com/47116151/53481489-5617ee80-3aa3-11e9-9bd2-32b6fb1dab9d.jpg)
+
 # LIST OF SUBSYSTEMS
 SL.NO|SUBSYSTEM NAME
 -|-
