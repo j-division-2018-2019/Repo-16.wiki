@@ -17,3 +17,20 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 14.|Thin rope|nylon|1.3mm diameter|1|...
 15.|Two channel relay|...|5V,controlled by arduino|2|...
 16.|Two way Tape|it is coated with an adhesive and a release liner|used to stick two surfaces|1|... 
+
+# TRANSPORT SYSTEM
+
+## CIRCUIT DIAGRAM
+![WhatsApp Image 2019-03-12 at 00 44 58](https://user-images.githubusercontent.com/47072071/54151528-05b86d80-4461-11e9-9de4-48cbfd1ddc47.jpeg)
+## FLOW CHART
+![TRANSPORT](https://user-images.githubusercontent.com/47072071/54152668-c9d2d780-4463-11e9-941d-3ec151cb150d.jpg)
+
+# STORAGE SYSTEM
+## CIRCUIT
+![WhatsApp Image 2019-03-12 at 00 45 36](https://user-images.githubusercontent.com/47072071/54152771-056da180-4464-11e9-84f0-81725c75e11e.jpeg)
+## FLOW CHART
+![STORAGE](https://user-images.githubusercontent.com/47072071/54152816-17e7db00-4464-11e9-9cdc-3ed473c945f8.jpg)
+
+# CONTROL UNIT
+## FLOW CHART
+![CONTROL](https://user-images.githubusercontent.com/47072071/54152910-57162c00-4464-11e9-8692-bc028c223e0a.jpg)
