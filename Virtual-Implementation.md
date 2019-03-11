@@ -23,7 +23,8 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 ## CIRCUIT DIAGRAM
 ![WhatsApp Image 2019-03-12 at 00 44 58](https://user-images.githubusercontent.com/47072071/54151528-05b86d80-4461-11e9-9de4-48cbfd1ddc47.jpeg)
 ## FLOW CHART
-![TRANSPORT](https://user-images.githubusercontent.com/47072071/54152668-c9d2d780-4463-11e9-941d-3ec151cb150d.jpg)
+![TRANSPORT (1)](https://user-images.githubusercontent.com/47072071/54153565-ecfe8680-4465-11e9-8f78-32ed776901f4.jpg)
+
 
 # STORAGE SYSTEM
 ## CIRCUIT
@@ -33,4 +34,4 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 
 # CONTROL UNIT
 ## FLOW CHART
-![CONTROL](https://user-images.githubusercontent.com/47072071/54152910-57162c00-4464-11e9-8692-bc028c223e0a.jpg)
+![CONTROL (1)](https://user-images.githubusercontent.com/47072071/54153548-e07a2e00-4465-11e9-9643-e884556fbc83.jpg)
