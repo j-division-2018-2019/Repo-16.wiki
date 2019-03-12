@@ -21,7 +21,8 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 # TRANSPORT SYSTEM
 
 ## CIRCUIT DIAGRAM
-![WhatsApp Image 2019-03-12 at 00 44 58](https://user-images.githubusercontent.com/47072071/54151528-05b86d80-4461-11e9-9de4-48cbfd1ddc47.jpeg)
+![WhatsApp Image 2019-03-12 at 10 57 36](https://user-images.githubusercontent.com/47072071/54176682-cec07700-44b5-11e9-8eec-84bd3becb6e8.jpeg)
+
 ## FLOW CHART
 ![TRANSPORT (1)](https://user-images.githubusercontent.com/47072071/54153565-ecfe8680-4465-11e9-8f78-32ed776901f4.jpg)
 
