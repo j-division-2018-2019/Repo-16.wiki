@@ -29,6 +29,8 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 4.|Nuts and Bolts|stainless steel,titanium|1mm diameter|10|...
 5.|IR sensor|...|3-5V,Digital switching output(0,1) to detect obstacles|1|...
 
+## control system:app
+
 
 # TRANSPORT SYSTEM
 
