@@ -1,4 +1,5 @@
 # Bill Of Materials
+## transport
 Sl no.|Part Name |Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1.|Reservoir|Acrylic sheet|Tough,high strength,(40x40x40)cm|1|Cutting and Bending
@@ -17,6 +18,16 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 14.|Thin rope|nylon|1.3mm diameter|1|...
 15.|Two channel relay|...|5V,controlled by arduino|2|...
 16.|Two way Tape|it is coated with an adhesive and a release liner|used to stick two surfaces|1|...
+
+## storage
+
+Sl no.|Part Name |Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed
+-|-|-|-|-|-
+1.|Reservoir|Acrylic sheet|Tough,high strength,(40x40x40)cm|1|Cutting and Bending
+2.|Container|Acrylic sheet|(10x10x10)cm|1|cutting and bending
+3.|Screws|stainless steel|0.4mm diameter|10|...
+4.|Nuts and Bolts|stainless steel,titanium|1mm diameter|10|...
+5.|IR sensor|...|3-5V,Digital switching output(0,1) to detect obstacles|2|...
 
 
 # TRANSPORT SYSTEM
