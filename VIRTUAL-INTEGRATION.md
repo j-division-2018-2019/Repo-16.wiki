@@ -28,4 +28,9 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 20.|Nuts and Bolts|stainless steel,titanium|1mm diameter|10|...
 21.|IR sensor|...|3-5V,Digital switching output(0,1) to detect obstacles|1|...
 
+## flow chart
+![flow](https://user-images.githubusercontent.com/47072071/56780081-8954d080-67fb-11e9-9ef6-998f94bd69a5.jpg)
+
+## 3d images
+
 
