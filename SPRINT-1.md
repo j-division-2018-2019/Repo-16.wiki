@@ -20,3 +20,9 @@ MATERIAL INTERACTION|1|-
 SPATIAL INTERACTION|1|-
 ## 4. PROGRAM
 ## 5. BUILT SUBSYSTEM PHOTO
+
+## functionality test plan
+functions|planned input|procedure|expected output|actual output|status
+-|-|-|-|-|-
+obstacle detection|signal from the ir|place an obstacle infront of the bot|red led on,bot halts|red led on,bot halts|pass
+motion|signal from app|power supply to the bot and giving forward backward motion|bot moves as per the command|bot moves as per the command|pass
