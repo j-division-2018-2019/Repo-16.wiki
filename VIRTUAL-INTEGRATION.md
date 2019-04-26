@@ -32,5 +32,9 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 ![flow](https://user-images.githubusercontent.com/47072071/56780081-8954d080-67fb-11e9-9ef6-998f94bd69a5.jpg)
 
 ## 3d images
+![WhatsApp Image 2019-04-26 at 08 21 10(1)](https://user-images.githubusercontent.com/47072071/56780322-74c50800-67fc-11e9-8cb2-113a9e99c458.jpeg)
+![WhatsApp Image 2019-04-26 at 08 21 10(2)](https://user-images.githubusercontent.com/47072071/56780323-755d9e80-67fc-11e9-8e5b-6a4ae93cb7ce.jpeg)
+![WhatsApp Image 2019-04-26 at 08 21 10](https://user-images.githubusercontent.com/47072071/56780324-755d9e80-67fc-11e9-9577-30d094d0e3fa.jpeg)
+
 
 
