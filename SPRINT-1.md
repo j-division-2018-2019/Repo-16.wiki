@@ -26,3 +26,10 @@ functions|planned input|procedure|expected output|actual output|status
 -|-|-|-|-|-
 obstacle detection|signal from the ir|place an obstacle infront of the bot|red led on,bot halts|red led on,bot halts|pass
 motion|signal from app|power supply to the bot and giving forward backward motion|bot moves as per the command|bot moves as per the command|pass
+
+## program
+![Screenshot (12)](https://user-images.githubusercontent.com/47116151/57005015-ccdf7e00-6bf1-11e9-98f6-28812ed54241.png)
+![Screenshot (13)](https://user-images.githubusercontent.com/47116151/57005044-1039ec80-6bf2-11e9-996e-ddc676bbcffd.png)
+
+
+ 
