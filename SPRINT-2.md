@@ -1,9 +1,9 @@
-## SUBSYSTEM NAME - STORAGE
+## SUBSYSTEM NAME - STORAGE & CONTROL
 ## FABRICATION PLAN
 
 PARTS|HANDCRAFTED PART|TYPE OF MATERIAL|FABRICATION PROCESS DETAILS|TIME
 -|-|-|-|-
-1.|SEPERATOR | ACRYLIC SHEET|DIIMENSION 9.5*9.5 CM  QUANTITY 1|20 MINS|
+1.|HOOK | METAL HOOK|CONNECTING THE HOOK TO THE FRONT FACE OF THE MODEL|-|
 
 ## SYSTEM INTERACTION DETAILS
 ||TRANSPORT|CONTROL UNIT|
@@ -13,10 +13,16 @@ MATERIAL INTERACTION|1|-
 SPATIAL INTERACTION|1|-
 DATA INTERACTION|-|1
 
-## PROGRAM
-![Screenshot (12)](https://user-images.githubusercontent.com/47116151/57005015-ccdf7e00-6bf1-11e9-98f6-28812ed54241.png)
-![Screenshot (13)](https://user-images.githubusercontent.com/47116151/57005044-1039ec80-6bf2-11e9-996e-ddc676bbcffd.png)
 
+## FABRICATION - bulding app
+## APP 
+![WhatsApp Image 2019-04-22 at 11 21 43](https://user-images.githubusercontent.com/47072071/56596492-4aadf300-660e-11e9-9c46-106bde7e694e.jpeg)
 
+## functionality test plan
+functions|planned input|procedure|expected output|actual output|status
+-|-|-|-|-|-
+forward motion|connecting bot and app|press the button|forward motion|forward motion|pass
+backward motion|connecting bot and app|press the button|backward motion|backward motion|pass
+stop |connecting bot and app|press the button|machine stops|machine stops|pass
  
-## BUILT SYSTEM 
+
