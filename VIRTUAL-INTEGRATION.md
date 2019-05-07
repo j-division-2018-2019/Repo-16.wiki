@@ -1,8 +1,8 @@
-#CIRCUIT FOR THE ENTIRE SYSTEM
+## CIRCUIT FOR THE ENTIRE SYSTEM
 
 ![WhatsApp Image 2019-04-22 at 10 54 27](https://user-images.githubusercontent.com/47072071/56484410-15f64a80-64ed-11e9-9552-990cdee43877.jpeg)
 
-#BOM OF THE FULL SYSTEM
+## BOM OF THE FULL SYSTEM
 
 Sl no.|Part Name |Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
