@@ -2,26 +2,13 @@
 ![black box](https://user-images.githubusercontent.com/47072071/52909316-bb522f80-32ac-11e9-9876-017792b539af.png)
 
 # List of main functions 
-1. Distance control
-2. Transporting load
-3. Breaking system
+
+1. Transporting load
+2. Breaking system
 4. safety notifications
 
 # User interface
-## load sensing
 
-user|machine
--|-
-switch on|system activation
- -|container/storage status sensing
- -|notification
-insert load|sense the load
--|store the load
- -|notification
-## distance control
-user|machine
--|-
-input distance|accept and verify the distance
 
 
 ## movement towards load
@@ -36,7 +23,8 @@ send starting signal|accept the signal
  pick the payload|
 
 # Function tree
-![ft_3](https://user-images.githubusercontent.com/47116151/52986537-e1e3a800-341d-11e9-8584-afa8db492990.jpg)
+![Ft_4](https://user-images.githubusercontent.com/47116151/57350309-3e33a980-717b-11e9-934d-062290ac5afa.jpg)
+
 
 # Glass Box
 ![glass_box_2](https://user-images.githubusercontent.com/47116151/52986410-87e2e280-341d-11e9-98a7-26c1278e13fd.jpg)
