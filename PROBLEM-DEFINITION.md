@@ -78,7 +78,7 @@ DURABILITY|0|0|0|1|***|1
 
 > Price range- not more than Rs.4000
 
-> dimensions 40 cm x 20 cm x 20 cm
+> dimensions 20 cm x 10 cm x 10 cm
 
 > weight-less than 1.5 kg
 
