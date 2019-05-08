@@ -36,5 +36,9 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 ![WhatsApp Image 2019-04-26 at 08 21 10(2)](https://user-images.githubusercontent.com/47072071/56780323-755d9e80-67fc-11e9-8e5b-6a4ae93cb7ce.jpeg)
 ![WhatsApp Image 2019-04-26 at 08 21 10](https://user-images.githubusercontent.com/47072071/56780324-755d9e80-67fc-11e9-9577-30d094d0e3fa.jpeg)
 
+## BOT
+![rope walking robot](https://user-images.githubusercontent.com/47115236/57321091-5f31c700-70b5-11e9-9161-7e9df143e401.PNG)
+
+
 
 
