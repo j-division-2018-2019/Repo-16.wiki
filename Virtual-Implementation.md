@@ -40,12 +40,12 @@ Sl no.|Part Name |Material with which part is made up of|Description about part|
 ![TRANSPORT (1)](https://user-images.githubusercontent.com/47072071/54153565-ecfe8680-4465-11e9-8f78-32ed776901f4.jpg)
 
 
-# STORAGE SYSTEM
-## CIRCUIT
-![WhatsApp Image 2019-03-12 at 00 45 36](https://user-images.githubusercontent.com/47072071/54152771-056da180-4464-11e9-84f0-81725c75e11e.jpeg)
-## FLOW CHART
+
+
+## STORAGE AND CONTROL UNIT
+### FLOW CHART
 ![STORAGE](https://user-images.githubusercontent.com/47072071/54152816-17e7db00-4464-11e9-9cdc-3ed473c945f8.jpg)
 
-# CONTROL UNIT
-## FLOW CHART
+
+### FLOW CHART
 ![CONTROL (1)](https://user-images.githubusercontent.com/47072071/54153548-e07a2e00-4465-11e9-9643-e884556fbc83.jpg)
